@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "parent_course_id": 806,
+  "courseid_note": "courseid is temporarily set equal to batch id because the supplied file did not contain a separate courseid field. Verify each courseid against the StudyPanda API before relying on it.",
+  "batches": [
+    {
+      "id": 559,
+      "title": "RRB ALP & TECHNICIAN (ALP CBT-1 + Grade-I + Grade-III) - शिखर बैच**",
+      "courseid": 559,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-06-08-0.4316073301486403.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 633,
+      "title": "मेधावी बैच ( नवोदय विद्यालय प्रवेश परीक्षा 2027 )",
+      "courseid": 633,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-18-0.8703246998032833.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
+      "id": 760,
+      "title": "RRB NTPC 2026 ( NTPC बैच )",
+      "courseid": 760,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-10-03-0.7797149217886379.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 999
+    },
+    {
+      "id": 495,
+      "title": "UPPCS 2026-27  (प्रतिज्ञा बैच 2.0) **",
+      "courseid": 495,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-02-04-0.19996881626405927.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 577,
+      "title": "UP PCS PRELIMS 2026 ( प्रतिज्ञा बैच   ) CRASH COURSE",
+      "courseid": 577,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-10-0.38255406857875107.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses"
+    },
+    {
+      "id": 455,
+      "title": "RBI Office Attendant 2026 (सेवक बैच)",
+      "courseid": 455,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-01-29-0.9204665139888426.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 510,
+      "title": "UP",
+      "courseid": 510,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-03-30-0.2010971674459432.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 630,
+      "title": "UP",
+      "courseid": 630,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-06-08-0.08031799177281074.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 722,
+      "title": "यूपी & राजस्थान बोर्ड Class 12th (PCB) – TOPPERS 2027 (2.0 बैच) **",
+      "courseid": 722,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-28-0.8740241081868044.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 844,
+      "title": "UP Board Hindi Medium 12th Class ( PCB ) CAPSULE CRASH COURSE 2027**",
+      "courseid": 844,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-20-0.7735312010443383.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 570,
+      "title": "SSC GD भर्ती 2027 (वीर बैच बंगाला ) **",
+      "courseid": 570,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-16-0.7243676872471583.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 571,
+      "title": "SSC GD भर्ती 2027 (वीर बैच)**",
+      "courseid": 571,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-06-26-0.034899425894198366.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 784,
+      "title": "SSC Mains 2026 Champions Batch **",
+      "courseid": 784,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-10-29-0.8987230134447446.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 785,
+      "title": "SSC Foundation Batch 2026 (संकल्प बैच) **",
+      "courseid": 785,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-01-25-0.10803677857551186.jpg",
+      "isActiveToken": true
+    },
+    {
+      "id": 853,
+      "title": "SSC MTS 2026–27 – विश्वास बैच Hindi Medium **",
+      "courseid": 853,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-13-0.5567399047832094.png",
+      "isActiveToken": true
+    },
+    {
+      "id": 854,
+      "title": "SSC MTS 2026–27 – विश्वास बैच English Medium  **",
+      "courseid": 854,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-13-0.2849691629253911.png",
+      "isActiveToken": true
+    },
+    {
+      "id": 226,
+      "title": "PCS फाउंडेशन 2025-26-27 ( प्रतिज्ञा बैच   ) *",
+      "courseid": 226,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2025-01-20-0.5519028370335253.jpg",
+      "isActiveToken": true
+    },
+    {
+      "id": 491,
+      "title": "ALLAHABAD HIGH COURT ( RO/ARO 2026 ) अपील बैच",
+      "courseid": 491,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-06-03-0.8173941680987495.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses"
+    },
+    {
+      "id": 787,
+      "title": "RO ARO Prelims+Mains 2026 अफ़सर बैच",
+      "courseid": 787,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-13-0.32144298695068263.png",
+      "isActiveToken": true,
+      "exam": "RWA Civil Services",
+      "price": 1999
+    },
+    {
+      "id": 582,
+      "title": "UP Police Constable भर्ती - खाकी Again बैच",
+      "courseid": 582,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-16-0.06177072519159754.jpeg",
+      "isActiveToken": true,
+      "exam": "Rojgar with Ankit",
+      "price": 799
+    },
+    {
+      "id": 669,
+      "title": "UPSSSC PET 2026 (वरदान बैच 4.O)",
+      "courseid": 669,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-08-14-0.8988480082268931.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 356,
+      "title": "Science Special Foundation Batch 2025",
+      "courseid": 356,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2025-11-01-0.887265256140315.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 508,
+      "title": "UP",
+      "courseid": 508,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-03-30-0.3647452662910682.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 631,
+      "title": "UP",
+      "courseid": 631,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_cour",
+      "isActiveToken": true
+    },
+    {
+      "id": 721,
+      "title": "यूपी & राजस्थान बोर्ड Class 12th (PCM) – TOPPERS 2027 (2.0 बैच) **",
+      "courseid": 721,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-28-0.9939742308996175.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 842,
+      "title": "UP Board Hindi Medium 12th Class ( PCM ) CAPSULE CRASH COURSE 2027 **",
+      "courseid": 842,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-20-0.5912972450618381.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 763,
+      "title": "RAIL FOUNDATION BATCH 2026 **",
+      "courseid": 763,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-18-0.9700656634506073.jpeg",
+      "isActiveToken": true
+    },
+    {
+      "id": 424,
+      "title": "SSC Foundation Batch 2026 ( लक्ष्य बैच)",
+      "courseid": 424,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-01-25-0.39589712226158247.jpg",
+      "isActiveToken": true
+    },
+    {
+      "id": 735,
+      "title": "ARMY 2027 – योद्धा बैच (Technical)",
+      "courseid": 735,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-30-0.2572745657890403.jpeg",
+      "isActiveToken": true,
+      "exam": "Rojgar with Ankit Defence",
+      "price": 699
+    },
+    {
+      "id": 736,
+      "title": "ARMY 2027 – योद्धा बैच (Nursing Assistant)",
+      "courseid": 736,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-30-0.6248009782173537.jpeg",
+      "isActiveToken": true,
+      "exam": "Rojgar with Ankit Defence",
+      "price": 699
+    },
+    {
+      "id": 737,
+      "title": "ARMY 2027 – योद्धा बैच (Clerk )",
+      "courseid": 737,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-09-30-0.7312639235008942.jpeg",
+      "isActiveToken": true,
+      "exam": "Rojgar with Ankit Defence",
+      "price": 699
+    }
+  ]
+}

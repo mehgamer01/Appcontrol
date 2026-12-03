@@ -12,6 +12,26 @@
       "isActiveToken": true
     },
     {
+      "id": 668,
+      "title": " UP SI ",
+      "courseid": 668,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-16-0.0588982971561266.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
+      "id": 582,
+      "title": "UP Police Constable",
+      "courseid": 582,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-07-16-0.06177072519159754.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 799
+    },
+    {
       "id": 633,
       "title": "मेधावी बैच ( नवोदय विद्यालय प्रवेश परीक्षा 2027 )",
       "courseid": 633,

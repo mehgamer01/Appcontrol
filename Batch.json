@@ -4,9 +4,9 @@
   "courseid_note": "courseid is temporarily set equal to batch id because the supplied file did not contain a separate courseid field. Verify each courseid against the StudyPanda API before relying on it.",
   "batches": [
     {
-      "id": 559,
+      "id": 127,
       "title": "RRB ALP & TECHNICIAN (ALP CBT-1 + Grade-I + Grade-III) - शिखर बैच**",
-      "courseid": 559,
+      "courseid": 127,
       "parent_course_id": 806,
       "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-06-08-0.4316073301486403.jpeg",
       "isActiveToken": true

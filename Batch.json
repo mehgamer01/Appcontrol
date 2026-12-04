@@ -12,6 +12,26 @@
       "isActiveToken": true
     },
     {
+      "id": 779,
+      "title": " Indian Navy भर्ती (01/2028 & 02/2028) – विक्रांत बैच COMBO (SSR/ ",
+      "courseid": 779,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-10-20-0.21687107052066756.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
+      "id": 514,
+      "title": " Indian Navy SSR ",
+      "courseid": 514,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-03-19-0.34799925956624045.jpg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
       "id": 668,
       "title": " UP SI ",
       "courseid": 668,

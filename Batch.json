@@ -12,6 +12,36 @@
       "isActiveToken": true
     },
     {
+      "id": 424,
+      "title": " ssc foundation 2026 new ",
+      "courseid": 477,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-01-02-0.39040282227592427.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
+      "id": 477,
+      "title": " Rail Foundation Batch 2025-26  ",
+      "courseid": 477,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-01-02-0.39040282227592427.jpeg",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
+      "id": 788,
+      "title": " RAILWAY STATION MASTER ( SELECTION BATCH ) ",
+      "courseid": 788,
+      "parent_course_id": 806,
+      "thumbnail": "https://appx-content-v2.classx.co.in/paid_course3/2026-11-13-0.3444114806773584.png",
+      "isActiveToken": true,
+      "exam": "All Courses",
+      "price": 1499
+    },
+    {
       "id": 779,
       "title": " Indian Navy भर्ती (01/2028 & 02/2028) – विक्रांत बैच COMBO (SSR/ ",
       "courseid": 779,

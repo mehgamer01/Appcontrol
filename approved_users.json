@@ -1,5 +1,17 @@
 {
-  "updatedAt": "2026-12-14T06:38:00.807Z",
+  "updatedAt": "2026-12-14T06:50:23.477Z",
   "lockEnabled": true,
-  "users": []
+  "users": [
+    {
+      "id": "RWA-8463-QS",
+      "name": "Rahul",
+      "expiry": "",
+      "allBatches": false,
+      "batches": [
+        "344",
+        "465"
+      ],
+      "addedAt": "2026-12-14T06:50:17.757Z"
+    }
+  ]
 }

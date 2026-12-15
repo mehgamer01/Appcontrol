@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T06:50:23.477Z",
+  "updatedAt": "2026-12-15T03:34:58.483Z",
   "lockEnabled": true,
+  "tempBatches": [
+    {
+      "id": "742",
+      "title": "RAIL FOUNDATION BATCH 2026 **",
+      "expiresAt": "2026-12-16T03:34:36.515Z",
+      "addedAt": "2026-12-15T03:34:36.515Z"
+    }
+  ],
   "users": [
     {
       "id": "RWA-8463-QS",

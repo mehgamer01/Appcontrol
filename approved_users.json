@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-15T14:14:09.262Z",
+  "updatedAt": "2026-12-15T14:29:56.164Z",
   "lockEnabled": true,
-  "tempBatches": [],
+  "tempBatches": [
+    {
+      "id": "94",
+      "title": "UPSI 2023 ( विनायक बैच )",
+      "expiresAt": "2026-12-16T14:29:46.708Z",
+      "addedAt": "2026-12-15T14:29:46.708Z"
+    }
+  ],
   "users": [
     {
       "id": "RWA-8463-QS",

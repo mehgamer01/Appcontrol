@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:52:26.447Z",
+  "updatedAt": "2026-12-16T05:54:34.280Z",
   "lockEnabled": true,
   "tempBatches": [
     {
@@ -9,5 +9,14 @@
       "addedAt": "2026-12-15T14:29:46.708Z"
     }
   ],
-  "users": []
+  "users": [
+    {
+      "id": "RWA-8463-QS",
+      "name": "Admin (Sumit)",
+      "expiry": "",
+      "allBatches": true,
+      "batches": [],
+      "addedAt": "2026-12-16T05:54:31.701Z"
+    }
+  ]
 }
